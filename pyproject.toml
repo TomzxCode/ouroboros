@@ -23,7 +23,7 @@ packages = ["src/ouroboros"]
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
 ]
 
 [tool.ruff]
